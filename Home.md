@@ -4,10 +4,10 @@ This has 3 parts:<br><br>
 2. Server Side<br>
 3. User Side<br>
 
-## The client side
-The Client side is for Raspberry PI. It is completely based on Python. This project uses Sleekxmpp library.
+## The Home Side
+The Home side is for Raspberry PI. It is completely based on Python. This project uses Sleekxmpp library.
 
-## The server Side
+## The Server Side
 The server side runs on the google cloud.
 
 ## The User Side
